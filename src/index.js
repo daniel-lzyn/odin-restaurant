@@ -71,6 +71,17 @@ import "./styles.css";
         contentEl.append(gridContainer);
     };
 
+    function contactPage() {
+        contentEl.replaceChildren();
+
+        const contactName = document.createElement('h2');
+        const phoneNumber = document.createElement('p');
+        contactName.textContent = "John Doe";
+        phoneNumber.textContent = "+1 888 888 888";
+
+        contentEl.append(contactName, phoneNumber);
+    }
+
     // Adding listener to the buttons.
     navEl.addEventListener('click', (e)=> {
         if(e.target.textContent === "About") {
@@ -82,7 +93,7 @@ import "./styles.css";
         };
 
         if(e.target.textContent === "Contact") {
-            alert("Contact page");
+            contactPage();
         }
     });
 
