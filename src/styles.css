@@ -35,3 +35,9 @@ button:hover {
 body > div {
     padding: 10px 15px;
 }
+
+.menu_container {
+    margin-top: 10px;
+    display: grid;
+    grid-template: repeat(3, 50px) / repeat(3, 1fr);
+}
