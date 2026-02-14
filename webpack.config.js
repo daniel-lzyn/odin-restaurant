@@ -13,11 +13,19 @@ export default {
         {type: "all", use: "source-map"},
     ],
     devServer: {
-        watchFiles: ["./src/index.html"]
+        watchFiles: ["./src/index.html", "./src/styles.css"]
     },
     plugins: [
         new HtmlWebpackPlugin({
             template: "./src/index.html",
         }),
     ],
-}
+    module: {
+        rules: [
+            {
+                test: /\.css$/i,
+                use: ['style-loader', 'css-loader'],
+            },
+        ],
+    },
+};
