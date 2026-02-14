@@ -9,4 +9,29 @@
 
 header {
     background-color: black;
+    padding: 15px 15px;
+}
+
+nav {
+    display: flex;
+    gap:15px;
+}
+
+button {
+    border: solid 2px white;
+    border-radius: 20px;
+    background-color: hsla(0, 0%, 100%, 0);
+    color: white;
+    padding: 5px 15px;
+    font-size: 1.2rem;
+}
+
+button:hover {
+    cursor: pointer;
+    border-color: hsl(0, 0%, 80%);
+    color: hsl(0, 0%, 80%);
+}
+
+body > div {
+    padding: 10px 15px;
 }
